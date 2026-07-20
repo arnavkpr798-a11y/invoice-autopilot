@@ -72,7 +72,7 @@ Requires Python 3.9+, a Google Cloud project, and an Anthropic API key.
 See [SETUP.md](SETUP.md) for the full walkthrough. In brief:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/invoice-autopilot.git
+git clone https://github.com/arnavkpr798-a11y/invoice-autopilot.git
 cd invoice-autopilot
 pip3 install -r requirements.txt
 cp .env.example .env

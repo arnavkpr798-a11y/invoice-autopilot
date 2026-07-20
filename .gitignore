@@ -1,0 +1,14 @@
+# Secrets — never commit
+.env
+credentials.json
+sa_credentials.json
+token.json
+drive_token.json
+
+# Runtime
+agent.log
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

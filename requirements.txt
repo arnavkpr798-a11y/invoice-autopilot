@@ -1,0 +1,29 @@
+# Invoice Automation Agent — Python dependencies
+
+# Anthropic Claude API
+anthropic>=0.40.0
+
+# Gmail API
+google-auth>=2.28.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.120.0
+
+# Google Sheets (service account auth)
+gspread>=6.1.0
+
+# PDF handling — used to validate/pre-process PDFs before sending to Claude
+pdfplumber>=0.11.0
+PyPDF2>=3.0.0
+
+# Scheduling
+schedule>=1.2.1
+
+# Outreach tool — web scraping + Google Places
+googlemaps>=4.10.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Environment variable loading
+python-dotenv>=1.0.1
